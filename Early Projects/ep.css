@@ -1,0 +1,37 @@
+html {
+  background-color: rgb(148, 151, 115);
+  background-image: url("../Assets/EP_B3.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+margin: 10px;
+border: 10px;
+padding: 30px;
+}
+
+gif {
+  position:right;
+  bottom: 10px;        
+  right: 20px;        
+  width: 120px;     
+  height: auto;       
+}
+
+f1 {
+  font-family: sans-serif;
+  color: rgb(251, 253, 251);
+  padding: 10;
+}
+
+f2 {
+  font-family: monospace;
+  color: rgb(246, 249, 247);
+  padding: 10;
+}
+
+li {
+  background-color: rgb(47, 54, 255);
+  border: 1px solid black;
+  margin-bottom: 10px;
+}
+

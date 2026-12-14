@@ -1,0 +1,32 @@
+html {
+background-color: rgb(92, 213, 224);
+margin: 10px;
+border: 10px;
+padding: 30px;
+}
+
+
+f1 {
+  font-family: sans-serif;
+  color: rgb(251, 232, 251);
+  padding: 10;
+}
+
+f2a {
+  font-family: monospace;
+  color: rgb(255, 255, 255);
+  padding: 10;
+}
+
+f2 {
+  font-family: monospace;
+  color: rgb(0, 255, 38);
+  padding: 10;
+}
+
+li {
+  background-color: rgb(47, 54, 255);
+  border: 1px solid black;
+  margin-bottom: 10px;
+}
+
